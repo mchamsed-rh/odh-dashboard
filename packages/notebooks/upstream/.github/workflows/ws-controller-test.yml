@@ -94,7 +94,7 @@ jobs:
         uses: helm/kind-action@v1
         with:
           version: v0.23.0
-          node_image: kindest/node:v1.25.16@sha256:5da57dfc290ac3599e775e63b8b6c49c0c85d3fec771cd7d55b45fae14b38d3b
+          node_image: kindest/node:v1.25.16@sha256:6110314339b3b44d10da7d27881849a87e092124afab5956f2e10ecdb463b025
           cluster_name: kind
 
       - name: Set up Go
